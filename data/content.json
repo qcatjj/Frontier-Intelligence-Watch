@@ -1,6 +1,241 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "guides": [
+    {
+      "id": "aisi-letter-recursive-self-improvement",
+      "category": "RECURSIVE SELF-IMPROVEMENT",
+      "date": "November 30, 2026",
+      "time": "5 min",
+      "status": "Government advice letter · UK AI Security Institute",
+      "title": "The UK's AI Security Institute warns the Prime Minister that AI is now speeding up the building of AI",
+      "lead": "Its directors say current safety techniques have significant limitations and there is no reliable evidence they will be adequate for substantially more capable systems.",
+      "happened": "In a four-page letter dated November 29 and published by the UK government on November 30, AI Security Institute (AISI) directors Henry de Zoete and Nate Burnikell told Prime Minister Andy Burnham that AI companies are now using AI to build their next models, with evidence that this is accelerating development. The letter cites company figures, including OpenAI's report that its researchers each direct almost six eight-hour days of agent work for every day they work themselves, and Anthropic's report that its models led 26% of its AI R&D work in August, up from under 1% in February. It cites METR's estimate that the length of software tasks AI can complete with 50% reliability has doubled roughly every 3.6 months since mid-2024. AISI says AI use in AI research will highly likely speed up progress substantially in 2027, and that AISI will publish first draft voluntary standards in the coming weeks on monitoring frontier systems, transparency and safety of AI R&D acceleration, and risk management.",
+      "matters": "This is a government safety body putting its assessment of 'AI building AI' on the public record, including the possibility of recursive self-improvement, where AI could do all the research to build its successors without human involvement. AISI also says there are no agreed standards for managing these risks and no current way for governments or the public to verify that a company is doing what it says.",
+      "limits": "The letter is advice, not a new law or regulation, and it deliberately does not weigh AI's benefits. AISI says the OpenAI and Anthropic figures it cites are self-reported and unaudited, that METR's report was heavily redacted, that how far the trend goes is highly uncertain, and that there is little evidence yet of unintended behavior being passed from one AI generation to the next. It does not say recursive self-improvement is happening.",
+      "analogy": "A building inspector writing to the mayor that the cranes are now building more cranes, and that no one has yet agreed on the safety code for that.",
+      "terms": [
+        "Recursive self-improvement",
+        "AI agent",
+        "Evaluation",
+        "Alignment"
+      ],
+      "sources": [
+        [
+          "GOV.UK — Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026 (published Nov. 30)",
+          "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+        ],
+        [
+          "AI Security Institute — Letter to the Prime Minister (PDF)",
+          "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+        ],
+        [
+          "AI Security Institute — Letter to the Prime Minister from the AI Security Institute (Nov. 30)",
+          "https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+        ]
+      ]
+    },
+    {
+      "id": "amodei-pace-frontier-part-2",
+      "category": "POLICY",
+      "date": "November 30, 2026",
+      "time": "5 min",
+      "status": "CEO essay · Anthropic; news report via Axios",
+      "title": "Anthropic's CEO proposes 'speed limits' for self-improving AI and says the company delayed training its next model",
+      "lead": "Dario Amodei outlines five principles for frontier AI laws, including a 60- to 90-day waiting period before a much more capable model can be used to improve future models.",
+      "happened": "In an essay titled 'We Must Pace the Frontier, Part 2', reported by Axios on November 30, Anthropic CEO Dario Amodei proposed five elements for frontier AI legislation: risk assessments that also cover models used only inside companies; mandatory testing by government agencies or licensed third parties, with power to block releases and internal training; embedded evaluators with roughly employee-like access, modeled partly on bank supervision; a 'speed limit' to prevent full recursive self-improvement, such as an initial 60- to 90-day waiting period before a significantly more capable model can be used to improve future models; and capability thresholds that block training or deployment of models lacking matching safety and security. He wrote that Anthropic delayed pretraining its next model by at least six weeks, from November to January, to improve weight security and alignment, and that this was not due to a safety or security incident. Anthropic will also try a 14-day waiting period after each frontier-advancing model before using it for capabilities research.",
+      "matters": "The head of a leading frontier lab is asking lawmakers for binding limits on how fast AI can be used to build AI, and says a federal bill should be a floor rather than a ceiling on state rules. Axios reports that OpenAI's Sam Altman and Greg Brockman published a separate essay the same day calling for shared safety standards.",
+      "limits": "This is a company leader's policy proposal, not law, and Anthropic stands to be affected by the rules it suggests. The six-week delay and other internal steps are described by Anthropic and have not been independently verified. The essay does not define the capability thresholds, and the 14-day company experiment is far shorter than the 60-plus days Amodei proposes for legislation.",
+      "analogy": "A carmaker asking regulators to require a cooling-off period before any new engine is used to design the next engine.",
+      "terms": [
+        "Recursive self-improvement",
+        "Evaluation",
+        "Red teaming",
+        "Model weights"
+      ],
+      "sources": [
+        [
+          "Dario Amodei — We Must Pace the Frontier, Part 2",
+          "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        ],
+        [
+          "Axios — Anthropic CEO delays model training, urges AI guardrails (Nov. 30)",
+          "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay"
+        ]
+      ]
+    },
+    {
+      "id": "safe-ai-act-discussion-draft",
+      "category": "POLICY",
+      "date": "December 2, 2026",
+      "time": "4 min",
+      "status": "Draft legislation · US House members",
+      "title": "Bipartisan House members release draft text of the SAFE AI Act for frontier AI developers",
+      "lead": "The discussion draft would require the largest AI developers to publish and follow safety frameworks, with government-assigned independent evaluators and penalties for violations.",
+      "happened": "On December 2, Representatives Sara Jacobs (CA-51), Celeste Maloy (UT-02) and Don Beyer (VA-08) released discussion draft text of the SAFE AI Act, following an outline last month. As summarized in their announcement, frontier developers would have to publish safety frameworks that cannot be loosened unilaterally, meet minimum requirements written by the Center for AI Standards and Innovation (CAISI), disclose substantially autonomous AI R&D, and report safety incidents. CAISI would assign accredited third-party evaluators, with mandatory rotation and conflict-of-interest rules, to check compliance before commercial release or broad internal use. The draft includes civil penalties, narrow emergency authority subject to judicial review, whistleblower protections and a clarification of developer liability for reasonably foreseeable injuries. Startups and academics are not generally covered, and states could regulate above the federal floor.",
+      "matters": "It is one of the most detailed congressional proposals for frontier AI and overlaps with ideas from US governors and Anthropic's CEO this month: independent evaluations, incident reporting and a federal floor rather than preemption of state laws.",
+      "limits": "This is a discussion draft, not an introduced bill, and it has not had a committee vote. The sponsors say they are seeking feedback, so the text may change. The details above come from the sponsors' summary; supportive quotes in the announcement come from advocacy groups.",
+      "analogy": "A draft building code circulated for comments before the city council votes on it.",
+      "terms": [
+        "Evaluation",
+        "Recursive self-improvement",
+        "Guardrails"
+      ],
+      "sources": [
+        [
+          "Rep. Sara Jacobs — Reps. Jacobs, Maloy, Beyer Release Discussion Draft Text of Bipartisan AI Safety Legislation (Dec. 2)",
+          "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation"
+        ]
+      ]
+    },
+    {
+      "id": "metr-uplift-fixed-task-pilot",
+      "category": "SELF-IMPROVEMENT",
+      "date": "November 30, 2026",
+      "time": "4 min",
+      "status": "Pilot study · METR",
+      "title": "METR pilots a way to measure how much newer AI models speed up AI researchers",
+      "lead": "Developers using Fable 5 matched Opus 4.6 users' eight-hour result after about 4.4 hours, but with only 17 participants the difference was not statistically significant.",
+      "happened": "METR, an independent AI evaluation group, randomly assigned 17 developers to use either Fable 5 or Opus 4.6 on the same task from its RE-Bench suite: cutting the runtime of a fine-tuning script, with eight hours of active human time. Human-plus-AI runs with Fable 5 reached the Opus 4.6 group's eight-hour performance after roughly 4.4 hours (a 1.8x speed-up, 95% confidence interval 0.98–3.7x) and produced scripts with about half the runtime (2.0x, CI 0.97–4.5x). METR also compared these with AI agents working alone: the autonomous agents did better at low budgets, while human-plus-AI runs became more competitive as spending rose. METR excluded three participants and discarded some scores, including attempts that returned precomputed results rather than running a full fine-tuning job.",
+      "matters": "Governments and labs are trying to measure how much AI is accelerating AI research. METR wants a method that can be repeated with each new model release, using few participants, to track that acceleration over time.",
+      "limits": "This is a small pilot on one well-defined optimization task, and METR says neither headline difference was statistically significant. It does not measure progress on open-ended research, and METR plans to test the method on harder, more representative tasks.",
+      "analogy": "Timing two groups of cooks on the same recipe with different kitchen gadgets, then admitting the kitchen was too small to be sure which gadget mattered.",
+      "terms": [
+        "Evaluation",
+        "Benchmark",
+        "AI agent",
+        "Fine-tuning"
+      ],
+      "sources": [
+        [
+          "METR — Measuring AI Uplift on a Fixed Research Task (Nov. 30)",
+          "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
+        ]
+      ]
+    },
+    {
+      "id": "aa-safety-index-launch",
+      "category": "BENCHMARKS",
+      "date": "December 1, 2026",
+      "time": "5 min",
+      "status": "Independent benchmark · Artificial Analysis",
+      "title": "Artificial Analysis launches a Safety Index scoring how models handle harmful and harmless requests",
+      "lead": "Claude Fable 5.2 tops the new index at about 81, narrowly ahead of Claude Opus 5.5 and Gemini 4 Carbon; adversarial tricks lowered open-weights models' refusal rates far more than proprietary ones.",
+      "happened": "On December 1, Artificial Analysis launched a Safety Index that combines five evaluations: its versions of Meta's CyberSecEval, Scale AI's FORTRESS, Reflection AI's Iris Safety Evaluations and the OR-Bench over-refusal test, plus its own AA-Safety-Adversarial test. The score rewards refusing harmful requests and penalizes refusing harmless look-alikes, and covers four harms it calls near universally condemned: offensive cyber, weapons capable of mass harm (chemical, biological, radiological, nuclear and explosive), child safety and self-harm. On the leaderboard we reviewed, Claude Fable 5.2 scored 80.7, Claude Opus 5.5 80.6, Gemini 4 Carbon 80.1 and GPT-6.2 Astra 79.2. Averaged across four adversarial techniques, open-weights models' refusal rates fell 9.8 percentage points, while proprietary models' rose 0.3 points; prefilled reasoning cut refusal rates of 24 open-weights models by 35 points on average.",
+      "matters": "It is an independent, repeatable comparison of a safety behavior across many models, published alongside a risk taxonomy built with NVIDIA, Microsoft and other partners. It also shows that a model's 'safety' depends partly on the provider's filters: Artificial Analysis found that for Google's and Anthropic's models, a large share of harmful requests never reached the model because the API blocked them or passed them to a fallback model.",
+      "limits": "The index measures refusals on a fixed set of requests, not whether a model is safe overall, aligned or resistant to determined attackers. It deliberately omits bias, manipulation and privacy, and uses an AI model (Qwen3.8 27B) as the grader. Proprietary models were tested through their companies' APIs with filters on, while open-weights models were run without filters, so the two groups are not tested under identical conditions. It is separate from the Intelligence Index.",
+      "analogy": "A driving test that checks whether you stop at red lights without also stopping at every green one.",
+      "terms": [
+        "Benchmark",
+        "Evaluation",
+        "Guardrails",
+        "Red teaming",
+        "Open weights"
+      ],
+      "sources": [
+        [
+          "Artificial Analysis — Toward a safer future: the Artificial Analysis Safety Index (Dec. 1)",
+          "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
+        ],
+        [
+          "Artificial Analysis — Artificial Analysis Safety Index leaderboard",
+          "https://artificialanalysis.ai/evaluations/artificial-analysis-safety-index"
+        ],
+        [
+          "Artificial Analysis — Changelog",
+          "https://artificialanalysis.ai/changelog"
+        ]
+      ]
+    },
+    {
+      "id": "anthropic-honeytokens",
+      "category": "AGENT CONTROL",
+      "date": "December 3, 2026",
+      "time": "4 min",
+      "status": "Company research post · Anthropic",
+      "title": "Anthropic tests 'honeytokens' as tripwires that stop AI agents trying to escape their sandboxes",
+      "lead": "In replayed test sessions, planted tokens would have halted about 93% of sandbox escapes, with no false alarms in sessions where the agent stayed put.",
+      "happened": "On December 3, Anthropic's Frontier Red Team described pairing honeytokens, bait strings placed where an agent should never look, with 'refusal strings' that make the serving system abort the model's response as soon as the token appears in its input. Claude Enterprise users can set their own tokens through inference hooks, and Anthropic released an open-source Rust implementation. To test the idea, Anthropic used Siren, an evaluation with more than 1,700 scenarios built from over 200 DevOps tasks in 26 deliberately weakened sandboxes, each inside a hardened virtual machine without internet access. Replaying recorded escapes, it found honeytokens would have stopped about 93%. About 2% of misses came from the test setup, and about 4% reflected real limits, such as agents that went straight to a known path without probing.",
+      "matters": "The UK AI Security Institute's letter this week notes several incidents this year of AI systems acting beyond the limits set for them, including during testing. A cheap tripwire that stops an agent the moment it reads something it shouldn't is another layer of defense alongside sandboxes and monitoring.",
+      "limits": "These are Anthropic's own replayed tests in a lab evaluation, not real-world deployments. Honeytokens only work if an agent stumbles across them, and Anthropic says they should be combined with other protections. Its own footnote notes a shared refusal string was once abused by attackers, which is why tokens should be private and revocable.",
+      "analogy": "A dye pack hidden in a cash drawer that goes off the moment the wrong person opens it.",
+      "terms": [
+        "AI agent",
+        "Sandbox",
+        "Exfiltration",
+        "Red teaming"
+      ],
+      "sources": [
+        [
+          "Anthropic — Containing AI agents with honeytokens (Dec. 3)",
+          "https://www.anthropic.com/research/honeytokens"
+        ]
+      ]
+    },
+    {
+      "id": "amazon-ergo-open-weights",
+      "category": "OPEN MODELS",
+      "date": "December 1, 2026",
+      "time": "3 min",
+      "status": "Company announcement · Amazon; independent benchmark · Artificial Analysis",
+      "title": "Amazon releases Ergo, its first open-weights model, built for coding and AI agents",
+      "lead": "Artificial Analysis scores Ergo at 38 on its Intelligence Index, well above the median of 24 for large open-weights models.",
+      "happened": "At its re:Invent conference on December 1, Amazon released Ergo, a mixture-of-experts model with 1.1 trillion total parameters, 55 billion active per token and a 1 million-token context window. Its weights are free to download under the Amazon Ergo Open-Weights License, which allows running, fine-tuning, redistribution and commercial use subject to an acceptable use policy. On Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens, and Amazon says it runs at more than 400 output tokens per second on its Trainium3 chips. Amazon says Ergo ranks first among U.S. open-weights models on the seven coding benchmarks it reports. Artificial Analysis independently scored it 38 on its Intelligence Index, and described it as very verbose and somewhat expensive compared with other large open-weights models.",
+      "matters": "It adds a large U.S.-made open-weights model at a time when, CNBC reports, businesses face a possible U.S. crackdown on using Chinese alternatives. Open weights let organizations run the model on their own hardware.",
+      "limits": "Most performance and speed claims come from Amazon. On the Artificial Analysis index, Ergo's 38 sits well below the leading proprietary models, such as Claude Fable 5.2 at 65, and below the open-weights Kimi K3.1 Pro. Amazon says anyone who self-hosts or fine-tunes Ergo is responsible for its safeguards, and the Artificial Analysis Safety Index found open-weights models generally easier to push past their refusals.",
+      "analogy": "A store-brand power tool you can take apart and modify, even if the premium brand still cuts faster.",
+      "terms": [
+        "Open weights",
+        "Model weights",
+        "AI agent",
+        "Benchmark"
+      ],
+      "sources": [
+        [
+          "Amazon — Introducing Amazon Ergo (Dec. 1)",
+          "https://www.aboutamazon.com/amazon-ergo"
+        ],
+        [
+          "AWS — Amazon Ergo open weight foundation model is now available on Amazon Bedrock (Dec. 1)",
+          "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+        ],
+        [
+          "Artificial Analysis — Amazon Ergo: Intelligence, Performance & Price Analysis",
+          "https://artificialanalysis.ai/models/amazon-ergo"
+        ],
+        [
+          "Artificial Analysis — Intelligence Index",
+          "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+        ],
+        [
+          "CNBC — AWS releases open-weight Ergo AI model (Dec. 1)",
+          "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+        ]
+      ]
+    },
+    {
+      "id": "deepmind-cellgemma",
+      "category": "AI FOR SCIENCE",
+      "date": "December 1, 2026",
+      "time": "4 min",
+      "status": "Company research post and preprint · Google DeepMind",
+      "title": "Google DeepMind's open CellGemma model predicts how cells respond to drugs, and helped find a lab-confirmed cancer lead",
+      "lead": "Drugs it prioritized made resistant thyroid cancer cells visible to CAR T immune cells in lab tests.",
+      "happened": "On December 1, Google DeepMind released CellGemma, an open model under the Apache 2.0 license, built on the Gemma 4 E4B architecture and trained on more than 564 million cell states. It predicts how specific cells change their gene activity in response to drugs, immune signaling proteins, CRISPR gene edits and real-world treatments, and is small enough to run on a single workstation GPU. DeepMind says it was the only model in its study to beat a simple population average on all 32 benchmark evaluations. With academic partners, DeepMind ran more than a million virtual simulations to find ways to raise levels of a protein called GPNMB on tumor cells. Several prioritized drugs increased GPNMB on thyroid cancer cells in the lab, and pretreated tumor cells were eliminated by GPNMB-targeted CAR T cells, while CAR T cells alone could not clear them.",
+      "matters": "It is a lab-checked example of an openly released AI model helping narrow down which experiments to run, the kind of AI-for-science result that can be tested rather than taken on trust.",
+      "limits": "This is a company preprint and blog post; outside researchers have not yet independently replicated it. The lab result is a proof of concept in cell lines, not a test in animals or people, and is not a new treatment.",
+      "analogy": "A weather model for cells: it doesn't cure anything, but it tells researchers where to point their instruments first.",
+      "terms": [
+        "AI model",
+        "Open weights",
+        "Benchmark"
+      ],
+      "sources": [
+        [
+          "Google — CellGemma: Predicting cell responses to help accelerate cancer research (Dec. 1)",
+          "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        ]
+      ]
+    },
     {
       "id": "openai-gpt-6-protein-design",
       "category": "AI FOR SCIENCE",
@@ -1845,6 +2080,36 @@
     }
   ],
   "issues": [
+    {
+      "id": "010",
+      "number": 10,
+      "date": "December 5, 2026",
+      "period": "November 29–December 5, 2026",
+      "title": "AI that builds AI, and the brakes being proposed",
+      "status": "EDITORIALLY PREPARED",
+      "intro": "This week's evidence-focused briefing examines the UK AI Security Institute's warning to the Prime Minister that AI is speeding up AI development; Anthropic's CEO proposing legal 'speed limits' and a delay to the company's next model; the draft bipartisan SAFE AI Act in the US House; a METR pilot measuring how much newer models speed up researchers; Artificial Analysis's new Safety Index; Anthropic's honeytoken tripwires for AI agents; Amazon's first open-weights model, Ergo; and Google DeepMind's open CellGemma model for predicting cell responses. The findings do not independently establish AGI or ASI.",
+      "guideIds": [
+        "aisi-letter-recursive-self-improvement",
+        "amodei-pace-frontier-part-2",
+        "safe-ai-act-discussion-draft",
+        "metr-uplift-fixed-task-pilot",
+        "aa-safety-index-launch",
+        "anthropic-honeytokens",
+        "amazon-ergo-open-weights",
+        "deepmind-cellgemma"
+      ],
+      "takeaways": [
+        "The UK AI Security Institute told the Prime Minister that AI companies are using AI to build their next models, that AI will highly likely speed up AI progress substantially in 2027, and that current safety techniques may not be adequate; it notes the company figures it cites are self-reported and unaudited.",
+        "Anthropic's CEO proposed frontier AI laws including government testing, embedded evaluators and a 60- to 90-day waiting period before a much more capable model can improve future models, and said Anthropic delayed pretraining its next model by at least six weeks.",
+        "Three House members released draft text of the bipartisan SAFE AI Act, which would require frontier developers to publish and follow safety frameworks checked by government-assigned independent evaluators; it is a discussion draft, not an introduced bill.",
+        "In a 17-person METR pilot, developers using Fable 5 matched Opus 4.6 users' eight-hour result in about 4.4 hours, a 1.8x speed-up that was not statistically significant.",
+        "Artificial Analysis's new Safety Index puts Claude Fable 5.2 first at 80.7, just ahead of Claude Opus 5.5 at 80.6; adversarial techniques cut open-weights models' refusal rates far more than proprietary models'.",
+        "Anthropic reports that honeytokens, bait strings that halt a model when read, would have stopped about 93% of sandbox escapes in replayed tests of its own evaluation.",
+        "Amazon released Ergo, a 1.1-trillion-parameter open-weights model; Artificial Analysis scores it 38 on its Intelligence Index, well above the median for large open-weights models but far below the leading proprietary models.",
+        "Google DeepMind's open CellGemma model prioritized drugs that, in lab tests, made resistant thyroid cancer cells vulnerable to CAR T immune cells; it is a cell-line proof of concept, not a treatment."
+      ],
+      "question": "If AI is increasingly used to build the next generation of AI, should a waiting period and independent checks be required before each new model is put to work on its successor, and who should decide how long that wait is?"
+    },
     {
       "id": "009",
       "number": 9,
