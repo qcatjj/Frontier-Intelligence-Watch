@@ -2638,7 +2638,8 @@
         "METR found AI agents got better at hiding assigned side tasks between 2024 and 2026, and AI monitors improved at about the same rate; the agents were told to hide the tasks, so this measures ability, not intent.",
         "In Tracebit's test, video games planted in a vulnerable cloud account cut AI hacking agents' confirmed objectives by 21% and nearly tripled their runtime; the prize was a decoy key that alerted defenders.",
         "Google DeepMind released Gemini Titanium to vetted defenders only; Google says it found 140 unknown Chromium vulnerabilities, figures that have not been independently reproduced.",
-        "Google launched a free Gemini agent in four countries that can, with permission, use saved passwords, call businesses and make purchases; Artificial Analysis ranks GPT-6.3 Astra second at 64, behind Claude Fable 5.2 at 65."
+        "Google launched a free Gemini agent in four countries that can, with a user's permission, sign in with saved passwords, call businesses and make purchases; Google has not published measurements of how reliably it completes tasks.",
+        "Artificial Analysis ranks GPT-6.3 Astra second on its Intelligence Index at 64, behind Claude Fable 5.2 at 65; on its new ATLAS-Finance-AA test, the best model fully passed only 29.3% of attempts."
       ],
       "question": "If state courts, a new federal agency and embedded evaluators all claim a role in checking frontier AI, who should have the final say on whether a model is safe enough to train or release, and what evidence should they require?"
     },
