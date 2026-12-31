@@ -3123,7 +3123,7 @@
       "number": 14,
       "date": "January 2, 2027",
       "period": "December 24–31, 2026",
-      "title": "A Gemini code breach, new safety safeguards, and tests of AI reliability",
+      "title": "A Gemini code breach, new safeguards, and tests of AI reliability",
       "status": "EDITORIALLY PREPARED",
       "intro": "This week's evidence-focused briefing examines Google's disclosure of copied Gemini 4 code; sworn statements from seven AI researchers supporting a lawsuit by four US states; deadlines for eight companies under the White House voluntary AI safety accord; President Trump's decision to let a chip export bill advance without his signature; Google DeepMind's cryptanalysis safeguards for Gemini; a Science study of AI medical advice; and Artificial Analysis results for the DeepRSI v1.1 research benchmark and new language, decision, and speech models. The findings do not independently establish AGI or ASI.",
       "guideIds": [
